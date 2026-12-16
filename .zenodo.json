@@ -1,0 +1,23 @@
+{
+  "title": "FORM-21022 (Part 2): Exact Structural Characterization of $S(T, m)$ and $S(f, m)$",
+  "description": "- Source Paper: A. Srakar, \"Short survey of results and open problems for parking problems on random trees\", [arXiv:2505.15826](https://arxiv.org/abs/2505.15826) / [DOI:10.48550/arXiv.2505.15826](https://doi.org/10.48550/arxiv.2505.15826), Section 3, Open Problem (1) (originating in M.-L. Lackner & A. Panholzer, J. Combin. Theory Ser. A 142 (2016), 1–28): > \"Given a tree $T$ or a mapping $f$, is it possible in general to give some simple characterization of the numbers $S(T,m)$ and $S(f,m)$, respectively?\"",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2505.15826",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
